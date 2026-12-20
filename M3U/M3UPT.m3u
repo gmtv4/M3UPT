@@ -16,7 +16,7 @@ https://streaming-live.rtp.pt/liverepeater/rtp2HD.smil/playlist.m3u8
 https://d1zx6l1dn8vaj5.cloudfront.net/out/v1/b89cc37caa6d418eb423cf092a2ef970/index.m3u8
 
 #EXTINF:-1 group-title="TV" tvg-id="TVI.pt" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/TVI.png",TVI
-https://video-auth6.iol.pt/live_tvi/live_tvi/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjAvMjAyNiAxMjozNjoxMCBBTSZoYXNoX3ZhbHVlPWJhU3RWU2tIaGNOU2JrQ2RVZmF2cVE9PSZ2YWxpZG1pbnV0ZXM9MTQ0MCZpZD1mMTNiZjJjZi0zZmM0LTQ3ODEtODVmYy05ODM2ZDRmY2FjMjU=/
+https://video-auth6.iol.pt/live_tvi/live_tvi/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjAvMjAyNiA3OjQ3OjEzIEFNJmhhc2hfdmFsdWU9TWd5Rk5CMm1ZcUNZZWtLUkl2dUNLdz09JnZhbGlkbWludXRlcz0xNDQwJmlkPWUyODAwOTViLWJhZjctNGE2OS1iY2NmLWYyZTdkYjFjMTA3Mw==/
 
 #EXTINF:-1 group-title="TV" tvg-id="RTP3.pt" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/rtpnoticias.png",RTP Notícias
 #EXTVLCOPT:http-user-agent=IE
@@ -27,7 +27,7 @@ https://streaming-live.rtp.pt/liverepeater/smil:rtpnHD.smil/playlist.m3u8
 https://d277k9d1h9dro4.cloudfront.net/out/v1/293e7c3464824cbd8818ab8e49dc5fe9/index.m3u8
 
 #EXTINF:-1 group-title="TV" tvg-id="CNNPortugal.pt" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/CNN-Portugal.png",CNN Portugal
-https://video-auth7.iol.pt/live_cnn/live_cnn/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjAvMjAyNiAxMjozNjoxMSBBTSZoYXNoX3ZhbHVlPTBlWk5aUUxvZU1IQzB5aVdNYU53REE9PSZ2YWxpZG1pbnV0ZXM9MTQ0MCZpZD05YTQ3MjVlMS0yZWFmLTQ3YWYtODAxYS0yYzc5YzU4MTY0M2U=/
+https://video-auth7.iol.pt/live_cnn/live_cnn/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjAvMjAyNiA3OjQ3OjE0IEFNJmhhc2hfdmFsdWU9RHYwNnF6V1VVQ0IrQ05sSU1QdGRXQT09JnZhbGlkbWludXRlcz0xNDQwJmlkPTcwODIyMzlmLWIxODAtNDFhMy1iOGRmLWU4ZmIzNTZiMDM5Yg==/
 
 #EXTINF:-1 group-title="TV" tvg-id="CNNPortugal.pt" tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/CNN-Portugal.png",CNN Portugal
 #https://github.com/LITUATUI/M3UPT/raw/refs/heads/main/M3U/CNN_Portugal.m3u
@@ -67,7 +67,7 @@ https://streaming-live.rtp.pt/liverepeater/rtpafrica.smil/playlist.m3u8
 https://streaming-live.rtp.pt/liverepeater/rtpi.smil/playlist.m3u8
 
 #EXTINF:-1 group-title="TV" tvg-id="TVIInternacional.pt" tvg-logo="https://github.com/LITUATUI/M3UPT/raw/main/logos/TVI-Internacional.png",TVI Internacional
-https://video-auth6.iol.pt/live_tvi_internacional/live_tvi_internacional/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjAvMjAyNiAxMjozNjoxMSBBTSZoYXNoX3ZhbHVlPVd0UXJoWCsrdjhhRDhrMC9kR2M5R1E9PSZ2YWxpZG1pbnV0ZXM9MTQ0MCZpZD0yODc3MjQ4OS0yOWY0LTQ3M2YtOWExZS0xMGFmYmU0YjdlNzc=/
+https://video-auth6.iol.pt/live_tvi_internacional/live_tvi_internacional/playlist.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMjAvMjAyNiA3OjQ3OjE0IEFNJmhhc2hfdmFsdWU9MGlnWmJ0b1ErZ1VTamZPMlhKanhMUT09JnZhbGlkbWludXRlcz0xNDQwJmlkPThlODFkZDU1LTg1YWMtNDBiNS04MmFhLTQ4ZGUzODA2ZmM0Zg==/
 
 #EXTINF:-1 group-title="TV" tvg-id="TVIInternacional.pt" tvg-logo="https://github.com/LITUATUI/M3UPT/raw/main/logos/TVI-Internacional.png",TVI Internacional
 #https://github.com/LITUATUI/M3UPT/raw/refs/heads/main/M3U/TVI_Internacional.m3u
